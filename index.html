@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Collection</title>
+
+<style>
+body{
+    margin:0;
+    background:#f2f2f2;
+    font-family:-apple-system,BlinkMacSystemFont,"Arial",sans-serif;
+}
+
+.container{
+    max-width:480px;
+    margin:0 auto;
+    background:#fff;
+    padding:20px 15px 30px;
+    text-align:center;
+}
+
+.title{
+    font-size:24px;
+    font-weight:600;
+    color:#333;
+    margin-top:10px;
+}
+
+.desc{
+    margin-top:15px;
+    font-size:15px;
+    color:#333;
+    line-height:1.9;
+    font-weight:600;
+}
+
+/* WhatsApp */
+.main-btn{
+    display:block;
+    margin-top:20px;
+    background:#25D366;
+    color:#fff;
+    font-size:18px;
+    padding:14px;
+    border-radius:12px;
+    text-decoration:none;
+}
+
+/* 下方按钮 */
+.sub-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.wechat-btn{
+    flex:1;
+    background:#07c160;
+    color:#fff;
+    padding:12px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    animation:blink 1.5s infinite;
+}
+
+.tg-btn{
+    flex:1;
+    background:#0088cc;
+    color:#fff;
+    padding:12px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    animation:blink 1.5s infinite;
+}
+
+@keyframes blink{
+    0%{opacity:1;}
+    50%{opacity:0.7;}
+    100%{opacity:1;}
+}
+
+/* Trust */
+.trust{
+    margin-top:20px;
+    background:#fafafa;
+    border-radius:12px;
+    padding:15px;
+    font-size:13px;
+    color:#666;
+    display:flex;
+    justify-content:space-around;
+}
+
+.trust div{
+    text-align:center;
+}
+
+/* 图片 */
+.img-box{
+    margin-top:20px;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.img-box img{
+    width:100%;
+}
+
+/* 微信弹窗 */
+#wechatModal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    z-index:999;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title">Premium Version · High-End Custom Collection</div>
+
+    <div class="desc">
+        Fast Worldwide Shipping · Free Delivery · Inspection Supported<br>
+        Top Quality AAA Grade<br>
+        Watches / Bags / Sneakers / Clothing<br>
+        High-End Custom / Retail & Wholesale / Overseas Customers<br>
+        Contact Customer Service · New Customers Only · 10% OFF First Order
+    </div>
+
+    <!-- WhatsApp -->
+    <a class="main-btn" href="https://wa.me/8617759830790" target="_blank">
+        Contact via WhatsApp
+    </a>
+
+    <!-- WeChat + Telegram -->
+    <div class="sub-buttons">
+        <a class="wechat-btn" onclick="openWechat()">Contact via WeChat</a>
+        <a class="tg-btn" href="https://t.me/leorose668" target="_blank">Contact via Telegram</a>
+    </div>
+
+    <!-- Trust -->
+    <div class="trust">
+        <div>🔒 Secure Payment</div>
+        <div>🚚 Worldwide Shipping</div>
+        <div>✅ Quality Inspection</div>
+        <div>↩ 7-Day Returns</div>
+    </div>
+
+    <div class="img-box">
+        <img src="bags.jpg">
+    </div>
+
+</div>
+
+<!-- 微信二维码弹窗 -->
+<div id="wechatModal">
+    <div style="background:#fff; width:300px; margin:100px auto; padding:20px; border-radius:12px; text-align:center; position:relative;">
+        
+        <div style="font-weight:bold; margin-bottom:10px;">Scan to Add WeChat</div>
+
+        <img src="wechat.png" style="width:100%; border-radius:10px;">
+
+        <div style="margin-top:10px; font-size:13px; color:#666;">
+            Please scan using WeChat
+        </div>
+
+        <div onclick="closeWechat()" style="position:absolute; top:10px; right:15px; font-size:20px; cursor:pointer;">
+            ×
+        </div>
+    </div>
+</div>
+
+<script>
+function openWechat(){
+    document.getElementById("wechatModal").style.display = "block";
+}
+function closeWechat(){
+    document.getElementById("wechatModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
